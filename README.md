@@ -2,9 +2,9 @@
 
 **ABES Engineering College, Ghaziabad | Course Code: 25VA351 | Session: 2026–27**
 
-- Student Name: **[Your Name]**
-- Roll Number: **[Your Roll Number]**
-- Branch / Section: **ECE / [Section]**
+- Student Name: **Nidhi Verma**
+- Roll Number: **2500320310082**
+- Branch / Section: **ECE / A**
 - Semester: **III (Odd Semester)**
 
 This repository contains implementations and run instructions for all 12 experiments listed in the FSD Workshop-I lab manual. Experiments 11 and 12 are value-added experiments.
