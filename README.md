@@ -60,14 +60,5 @@ This repository contains implementations and run instructions for all 12 experim
 - [ ] Experiment 11 — Docker build, running container and API response
 - [ ] Experiment 12 — React app, API and (if deployed) Render URL
 
-## Git submission
-
-The instruction sheet asks for a separate commit and push after each experiment. Example:
-
-```bash
-git add Experiment-01-Event-Loop
-git commit -m "Experiment 01: Node.js event loop"
-git push
-```
 
 Repeat in experiment order. Do not claim a screenshot, test, commit, or deployment until you have actually completed it.
