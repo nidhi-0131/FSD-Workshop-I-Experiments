@@ -35,16 +35,6 @@ This repository contains implementations and run instructions for all 12 experim
 - Git and a GitHub account
 - Docker Desktop for Experiments 11–12
 
-## Important setup notes
-
-1. Open this repository's root folder in VS Code.
-2. Read the `README.md` inside an experiment before running it.
-3. Run `npm install` inside the relevant Node.js project folder.
-4. Copy `.env.example` to `.env` and fill in your own local/Atlas connection values where needed.
-5. Never commit `.env`, credentials, `node_modules`, or API keys.
-6. Each experiment contains its own `screenshots/` folder. Save genuine screenshots there after running and verifying the experiment. The root `output/` folder is also provided to match the submission instruction sheet.
-7. Replace the student placeholders above before submitting.
-
 ## Screenshot checklist
 
 - [ ] Experiment 01 — terminal output showing events and event-loop callbacks
@@ -59,6 +49,3 @@ This repository contains implementations and run instructions for all 12 experim
 - [ ] Experiment 10 — Git commit/push and GitHub repository
 - [ ] Experiment 11 — Docker build, running container and API response
 - [ ] Experiment 12 — React app, API and (if deployed) Render URL
-
-
-Repeat in experiment order. Do not claim a screenshot, test, commit, or deployment until you have actually completed it.
